@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kourovka.«15.95».exists_derangement_of_transitive",
+    "Kourovka.«15.95».dvd_card_of_transitive_isPGroup",
+    "Kourovka.«15.95».kourovka_15_95.variants.regular",
+    "Kourovka.«15.95».kourovka_15_95.variants.abelian",
+    "Kourovka.«15.95».kourovka_15_95.variants.prime_degree",
+    "Kourovka.«15.95».kourovka_15_95.variants.p_eq_two",
+    "Kourovka.«15.95».kourovka_15_95.variants.p_eq_three"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
