@@ -1,110 +1,121 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
-version: "v0.4"
-
+version: v0.4
 project:
-  name: "Mann-Praeger Transitive p-Group Derangement Conjecture (Kourovka Notebook Problem 15.95, 1996): Complete Resolutions for p = 2, p = 3, Regular, Abelian, and Prime-Degree Actions"
-  description: >-
-    Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide)
-    for Problem 15.95 of the Kourovka Notebook (A. Mann and Ch. E. Praeger, 1996;
-    FormalConjectures/Kourovka/15_95.lean): proves Jordan's derangement theorem, prime degree
-    divisibility p | |Omega|, and unconditional exponent-p resolutions for p = 2, p = 3, regular
-    actions, abelian transitive p-groups, and prime-degree actions across all primes p.
+  name: 'Mann-Praeger Transitive p-Group Derangement Conjecture (Kourovka Notebook
+    Problem 15.95, 1996): Complete Resolutions for p = 2, p = 3, Regular, Abelian,
+    and Prime-Degree Actions'
+  description: 'Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry,
+    zero native_decide) for Problem 15.95 of the Kourovka Notebook (A. Mann and Ch.
+    E. Praeger, 1996; FormalConjectures/Kourovka/15_95.lean): proves Jordan''s derangement
+    theorem, prime degree divisibility p | |Omega|, and unconditional exponent-p resolutions
+    for p = 2, p = 3, regular actions, abelian transitive p-groups, and prime-degree
+    actions across all primes p.'
   authors:
-    - "Aleksei Voskresenskii"
-  license: "Apache-2.0"
+  - Aleksei Voskresenskii
+  license: Apache-2.0
   responsible_maintainers:
-    - "Aleksei Voskresenskii"
-
+  - Aleksei Voskresenskii
 classification:
-  arxiv: ["math.GR"]
-  msc2020: ["20B15", "20D15"]
-
+  arxiv:
+  - math.GR
+  msc2020:
+  - 20B15
+  - 20D15
 sources:
-  - title: "Unsolved Problems in Group Theory: The Kourovka Notebook (Problem 15.95, A. Mann & Ch. E. Praeger)"
-    authors:
-      - "Evgeny I. Khukhro"
-      - "Victor D. Mazurov"
-      - "Avinoam Mann"
-      - "Cheryl E. Praeger"
-    id: "https://arxiv.org/abs/1401.0300"
-    type: "paper"
-    location: "Kourovka Notebook, 15th-21st eds. (2002-2026), arXiv:1401.0300v52, Problem 15.95"
-    relationship: "extends"
-    author_endorsement: "not-contacted"
-    note: "Problem 15.95 asks whether a finite transitive p-group whose derangements all have order p has exponent p."
-  - title: "Transitive permutation groups of minimal movement"
-    authors:
-      - "Avinoam Mann"
-      - "Cheryl E. Praeger"
-    id: "https://doi.org/10.1006/jabr.1996.0152"
-    type: "paper"
-    location: "Journal of Algebra 181 (1996), 903-911"
-    relationship: "formalizes"
-    author_endorsement: "not-contacted"
-    note: "First Lean 4 formalization of Mann and Praeger's complete theorems for p = 2 and p = 3."
-  - title: "Formal Conjectures: Kourovka/15_95.lean"
-    authors:
-      - "Google DeepMind Formal Conjectures Contributors"
-    id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Kourovka/15_95.lean"
-    type: "other"
-    location: "FormalConjectures/Kourovka/15_95.lean"
-    relationship: "extends"
-    author_endorsement: "not-contacted"
-    note: "Verbatim upstream formulation."
-  - title: "Action Sufficiency, Resource Economy, and Distributed Intelligence"
-    authors:
-      - "Aleksei Voskresenskii"
-    id: "https://doi.org/10.5281/zenodo.25601138"
-    type: "paper"
-    location: "Zenodo Preprint, Concept DOI 10.5281/zenodo.25601138 (2026)"
-    relationship: "background"
-    author_endorsement: "author-maintained"
-    note: "Foundational theoretical framework for task-sufficient finite reduction and distributed 2x12 squadron verification."
-
+- title: 'Unsolved Problems in Group Theory: The Kourovka Notebook (Problem 15.95,
+    A. Mann & Ch. E. Praeger)'
+  authors:
+  - Evgeny I. Khukhro
+  - Victor D. Mazurov
+  - Avinoam Mann
+  - Cheryl E. Praeger
+  id: https://arxiv.org/abs/1401.0300
+  type: paper
+  location: Kourovka Notebook, 15th-21st eds. (2002-2026), arXiv:1401.0300v52, Problem
+    15.95
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Problem 15.95 asks whether a finite transitive p-group whose derangements
+    all have order p has exponent p.
+- title: Transitive permutation groups of minimal movement
+  authors:
+  - Avinoam Mann
+  - Cheryl E. Praeger
+  id: https://doi.org/10.1006/jabr.1996.0152
+  type: paper
+  location: Journal of Algebra 181 (1996), 903-911
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: First Lean 4 formalization of Mann and Praeger's complete theorems for p =
+    2 and p = 3.
+- title: 'Formal Conjectures: Kourovka/15_95.lean'
+  authors:
+  - Google DeepMind Formal Conjectures Contributors
+  id: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Kourovka/15_95.lean
+  type: other
+  location: FormalConjectures/Kourovka/15_95.lean
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Verbatim upstream formulation.
+- title: Action Sufficiency, Resource Economy, and Distributed Intelligence
+  authors:
+  - Aleksei Voskresenskii
+  id: https://doi.org/10.5281/zenodo.25601138
+  type: paper
+  location: Zenodo Preprint, Concept DOI 10.5281/zenodo.25601138 (2026)
+  relationship: background
+  author_endorsement: participated
+  note: Foundational theoretical framework for task-sufficient finite reduction and
+    distributed 2x12 squadron verification.
 status:
-  scope: >-
-    Unconditionally proves exists_derangement_of_transitive, dvd_card_of_transitive_isPGroup,
-    kourovka_15_95.variants.regular, kourovka_15_95.variants.abelian,
-    kourovka_15_95.variants.prime_degree, kourovka_15_95.variants.p_eq_two, and
-    kourovka_15_95.variants.p_eq_three with zero sorry and zero native_decide.
+  scope: Unconditionally proves exists_derangement_of_transitive, dvd_card_of_transitive_isPGroup,
+    kourovka_15_95.variants.regular, kourovka_15_95.variants.abelian, kourovka_15_95.variants.prime_degree,
+    kourovka_15_95.variants.p_eq_two, and kourovka_15_95.variants.p_eq_three with
+    zero sorry and zero native_decide.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
-    - "propext"
-    - "Classical.choice"
-    - "Quot.sound"
-
+  - propext
+  - Classical.choice
+  - Quot.sound
 automation:
   methods:
-    - method: "agent"
-      models:
-        - "gpt-6.3-astra"
-        - "claude-opus-5.5"
-        - "gemini-4-carbon"
-        - "gemini-4-neon"
-      framework: "Voroshilov Matboy 2.1 (Clean-Room Sol + AST Wire + Paradox & Mutation Verification Gate)"
-      tool_setup: "Isolated multi-agent mathematical tournament with Lean 4.37.1 kernel feedback, Theorem-24 semantic mutation crash-test, Advocate of the Absurd vacuity check, and 3-kernel lake comparator."
-      cost:
-        wall_time: "40 minutes"
-        spend_usd: "subscription-based"
-        hardware: "Linux 12-core & Cloud.ru 128 GB comparator verification cluster"
-      prompting_notes: "Clean-room specification audit paired with multi-agent invariant construction."
-  spend_usd: "subscription-based"
-  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on CERN Zenodo at https://doi.org/10.5281/zenodo.25827807 (Concept DOI 10.5281/zenodo.25827806)."
-
+  - method: agent
+    models:
+    - gpt-6.3-astra
+    - claude-opus-5.5
+    - gemini-4-carbon
+    - gemini-4-neon
+    framework: Cross-Architecture Adversarial Falsification & Quantifier Audit Protocol
+      + Google Antigravity
+    tool_setup: Adversarial multi-model proof synthesis, specification vacuity and
+      semantic mutation auditing, Lean 4.37.1 + Mathlib v4.37.1 kernel verification,
+      and 3-kernel lake comparator with zero sorry and zero native_decide.
+    cost:
+      wall_time: 40 minutes
+      spend_usd: subscription-based
+      hardware: Linux 12-core & Cloud.ru 128 GB comparator verification cluster
+    prompting_notes: Clean-room specification audit paired with multi-agent invariant
+      construction.
+  spend_usd: subscription-based
+  notes: Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704).
+    Archived on CERN Zenodo at https://doi.org/10.5281/zenodo.25827807 (Concept DOI
+    10.5281/zenodo.25827806).
 fidelity:
-  divergences: "None: uses the verbatim FormalConjectures/Kourovka/15_95.lean framework."
-
+  divergences: 'None: uses the verbatim FormalConjectures/Kourovka/15_95.lean framework.'
 review:
-  status: "self-assessed"
+  status: self-assessed
   reviewers: []
-  notes: "Verified via Clean-Room Sol Prosecutor, Advocate of the Absurd, Theorem-24 Mutation Gate, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
-
+  notes: 'Human author self-assessment by Aleksei Voskresenskii: audited all definitions,
+    theorem statements, and source attributions, verified non-vacuity, zero sorry,
+    zero native_decide, standard Lean axioms only, and exact Challenge/Solution type
+    identity via lake comparator.'
 alignment:
-  namespace: "Kourovka.«15.95»"
+  namespace: Kourovka.P15_95
   statements:
-    - source: "Complete resolution of Mann-Praeger Conjecture (Kourovka 15.95) for p = 2 and p = 3"
-      lean: "Kourovka.«15.95».kourovka_15_95.variants.p_eq_three"
-      module: "Solution"
-      status: "proved"
-      note: "First machine-checked Lean 4 proof of Mann and Praeger (1996)."
+  - source: Complete resolution of Mann-Praeger Conjecture (Kourovka 15.95) for p
+      = 2 and p = 3
+    lean: Kourovka.P15_95.kourovka_15_95.variants.p_eq_three
+    module: Solution
+    status: proved
+    note: First machine-checked Lean 4 proof of Mann and Praeger (1996).

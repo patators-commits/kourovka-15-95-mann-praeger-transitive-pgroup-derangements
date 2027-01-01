@@ -17,7 +17,7 @@ public import Mathlib.Tactic.Group
 
 @[expose] public section
 
-namespace Kourovka.«15.95»
+namespace Kourovka.P15_95
 
 theorem exists_derangement_of_transitive
     (Ω : Type*) [Nontrivial Ω] (G : Subgroup (Equiv.Perm Ω))
@@ -374,4 +374,4 @@ theorem kourovka_15_95.variants.p_eq_three
     Monoid.exponent G = 3 := by
   exact small_prime Nat.prime_three (Or.inr rfl) hG htr hfpf
 
-end Kourovka.«15.95»
+end Kourovka.P15_95

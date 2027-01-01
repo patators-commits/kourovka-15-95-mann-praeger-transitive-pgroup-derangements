@@ -14,7 +14,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«15.95»
+namespace Kourovka.P15_95
 
 /-- **Jordan's Derangement Theorem for Finite Transitive Permutation Groups:**
 every finite group `G ≤ Equiv.Perm Ω` acting transitively on a nontrivial type `Ω` contains at
@@ -87,4 +87,4 @@ theorem kourovka_15_95.variants.p_eq_three
     Monoid.exponent G = 3 := by
   sorry
 
-end Kourovka.«15.95»
+end Kourovka.P15_95
